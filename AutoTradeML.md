@@ -2,22 +2,22 @@
 
 This project demonstrates an end-to-end pipeline for analyzing stock market data and generating automated trading signals using Python and Machine Learning techniques.
 
-1. Data Acquisition & Preprocessing
+## 1. Data Acquisition & Preprocessing
 > Data Source: The project uses the yfinance library to download historical market data for Apple Inc. (AAPL).
 > Timeframe: It fetches 2 years of data at a 1-hour (H1) interval, which is ideal for swing trading or short-term trend following.
 > Cleaning: The code handles multi-index columns often returned by the Yahoo Finance API and prepares the dataframe for feature engineering.
 
-2. Feature Engineering & Technical Indicators
+## 2. Feature Engineering & Technical Indicators
 > The strategy relies on a combination of trend-following and momentum indicators:
 > Simple Moving Average (SMA30): Used to identify the overall direction of the price trend.
 > SuperTrend Indicator: The notebook implements a trend-following mechanism (identified as ST_Line and ST_Trend in the code) to filter market noise and confirm buy/sell directions.
 
-3. Machine Learning Application
+## 3. Machine Learning Application
 > The primary goal is to transform historical price movements into a classification or regression problem where the model learns to predict:
 > Buy Signals (AL): Represented by green upward triangles on the chart.
 > Sell Signals (SAT): Represented by red downward triangles.
 
-4. Visualization & Analysis
+## 4. Visualization & Analysis
 > The final part of the code utilizes matplotlib with a "dark_background" style to create a professional financial dashboard:
 > Price Plot: Displays the closing price with 30% transparency to emphasize indicators.
 > Dynamic Trend Coloring: The SuperTrend line changes color (Red for Downtrend, Green for Uptrend) dynamically based on the calculated values.
