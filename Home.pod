@@ -342,7 +342,7 @@ This project implements a Deep Learning model to recognize and classify handwrit
 <hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
 
       <h3>Currency Exchange Rate Prediction (Prophet)</h3>
-      <p>This project implements a Content-Based Recommendation System specifically designed for the women's fashion industry. By utilizing Deep Learning and Feature Extraction, the system can analyze an input image (e.g., a dress or a handbag) and find the most visually similar items from a large product catalog.</p>
+      <p>This project is an interactive web application designed to forecast currency exchange rates using the Prophet forecasting model developed by Meta. The application fetches real-time financial data via the Yahoo Finance API and provides users with visual insights into future price trends, seasonality, and historical patterns.</p>
 
 <div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
   
