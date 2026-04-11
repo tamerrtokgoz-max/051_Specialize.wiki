@@ -136,7 +136,7 @@ This project implements a Deep Learning model to recognize and classify handwrit
 
 </div>
 
-      <h3>Passwoprd Strenght Checker (ML)</h3>
+      <h3>Password Strenght Checker (ML)</h3>
       <p>This project focuses on enhancing cybersecurity by using Natural Language Processing (NLP) and Classification algorithms to evaluate the strength of user passwords. Instead of using traditional rule-based methods (e.g., checking for a minimum length), this tool learns from vast datasets of leaked and secure passwords to predict if a password is "Weak," "Medium," or "Strong."</p>
 
 <div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
