@@ -29,8 +29,8 @@
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
 
       <h3>BitcoinPricePredict_ML (SVR)</h3>
       <p>A data-driven approach to crypto-forecasting. This model processes market volatility into actionable insights, providing a mathematical baseline for Bitcoin's future price action.</p>
@@ -53,8 +53,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Dynamic Pricing Strategy(UBER Price / Brent Petrol Inflation)</h3>
       <p>Bridging Data Science and Business Strategy: An automated framework for implementing real-time dynamic pricing to drive revenue growth and operational efficiency.</p>
 
@@ -98,8 +99,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>MNIST Hand Writing</h3>
       <p>MNIST Handwritten Digit Classification
 This project implements a Deep Learning model to recognize and classify handwritten digits (0-9) using the classic MNIST dataset. It demonstrates the fundamental principles of Computer Vision and neural network architecture using the Keras/TensorFlow framework.</p>
@@ -122,8 +124,9 @@ This project implements a Deep Learning model to recognize and classify handwrit
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>House Price Prediction using Regression Analysis</h3>
       <p>This project implements a comprehensive machine learning pipeline to predict real estate prices based on various structural and geographical features. By comparing multiple Regression models, the project identifies the most effective patterns for financial forecasting in the housing market.</p>
 
@@ -140,8 +143,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Stock Market Prediction (LSTM)</h3>
       <p>This project leverages Long Short-Term Memory (LSTM) networks, a specialized type of Recurrent Neural Network (RNN), to predict future stock market prices. Unlike traditional models, LSTM is designed to "remember" long-term dependencies, making it ideal for the volatile and time-sensitive nature of financial markets.</p>
 
@@ -163,8 +167,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
 
       <h3>Password Strenght Checker (ML)</h3>
       <p>This project focuses on enhancing cybersecurity by using Natural Language Processing (NLP) and Classification algorithms to evaluate the strength of user passwords. Instead of using traditional rule-based methods (e.g., checking for a minimum length), this tool learns from vast datasets of leaked and secure passwords to predict if a password is "Weak," "Medium," or "Strong."</p>
@@ -187,8 +192,10 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Stock Market (Momentum)</h3>
       <p>This project focuses on Quantitative Finance by implementing a momentum-based trading strategy. Unlike predictive AI models, this system uses historical price action and mathematical indicators to generate objective "Buy" and "Sell" signals, aiming to capitalize on existing market trends.</p>
 
@@ -210,8 +217,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Stock Market (Quantative)</h3>
       <p>This project focuses on Quantitative Analysis (Quant), applying mathematical and statistical methods to evaluate the performance, volatility, and risk profiles of various stocks (e.g., AAPL, GOOGL, MSFT, NFLX). It serves as a data-driven foundation for building balanced investment portfolios.</p>
 
@@ -233,8 +241,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Time Series Arima</h3>
       <p>This project implements the ARIMA (Autoregressive Integrated Moving Average) model, a foundational statistical algorithm for time-series forecasting. It is specifically designed to analyze and predict future points in a series by modeling the internal structures of the data, such as trend and stationarity.</p>
 
@@ -256,8 +265,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Time Series Arima</h3>
       <p>This project implements the ARIMA (Autoregressive Integrated Moving Average) model, a foundational statistical algorithm for time-series forecasting. It is specifically designed to analyze and predict future points in a series by modeling the internal structures of the data, such as trend and stationarity.</p>
 
@@ -279,8 +289,9 @@ ________________________________________________________________________________
   </a>
 
 </div>
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>Water Quality Classification for Potability</h3>
       <p>This project focuses on Environmental Data Science, specifically classifying whether water is safe for human consumption (potable) based on its chemical and physical properties. It addresses a critical public health challenge by automating the evaluation of water safety using machine learning.</p>
 
@@ -303,8 +314,9 @@ ________________________________________________________________________________
 
 </div>
 
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
       <h3>AI-Powered Fashion Recommendation System</h3>
       <p>This project implements a Content-Based Recommendation System specifically designed for the women's fashion industry. By utilizing Deep Learning and Feature Extraction, the system can analyze an input image (e.g., a dress or a handbag) and find the most visually similar items from a large product catalog.</p>
 
@@ -327,8 +339,9 @@ ________________________________________________________________________________
 
 </div>
 
-___________________________________________________________________________________________________________________________________________________
-___________________________________________________________________________________________________________________________________________________
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
   </div>
   </section>
 </body>
