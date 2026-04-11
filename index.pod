@@ -202,6 +202,27 @@ This project implements a Deep Learning model to recognize and classify handwrit
 
 </div>
 
+      <h3>Stock Market (Quantative)</h3>
+      <p>This project focuses on Quantitative Analysis (Quant), applying mathematical and statistical methods to evaluate the performance, volatility, and risk profiles of various stocks (e.g., AAPL, GOOGL, MSFT, NFLX). It serves as a data-driven foundation for building balanced investment portfolios.</p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/StockMarket_QuantitativeAnalysis.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a> 
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/StockMarket_Momentum" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/SM_Quant" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
 
   </div>
   </section>
