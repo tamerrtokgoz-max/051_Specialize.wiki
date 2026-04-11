@@ -16,3 +16,6 @@
 ## Key Performance Goals
 > Accuracy: Achieving high precision in identifying various handwriting styles.
 > Evaluation: Visualizing model performance through accuracy/loss curves and testing on unseen data to ensure generalization.
+<img width="784" height="420" alt="image" src="https://github.com/user-attachments/assets/0b57030d-db95-4d04-80e6-3189efd7c9e5" />
+
+<img width="983" height="664" alt="image" src="https://github.com/user-attachments/assets/ab83d2b9-5327-4ee2-a183-70535158b3ac" />
