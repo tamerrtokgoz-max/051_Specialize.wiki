@@ -32,10 +32,6 @@
     </div>
 
 
-<img width="1362" height="788" alt="image" src="https://github.com/user-attachments/assets/fa4467ac-f155-4ce2-8042-c75c558bbf3e" />
-
-
-
   </section>
 </body>
 </html>
