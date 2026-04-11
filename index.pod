@@ -119,6 +119,23 @@ This project implements a Deep Learning model to recognize and classify handwrit
 
 </div>
 
+      <h3>House Price Prediction using Regression Analysis</h3>
+      <p>This project implements a comprehensive machine learning pipeline to predict real estate prices based on various structural and geographical features. By comparing multiple Regression models, the project identifies the most effective patterns for financial forecasting in the housing market.</p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/MultipleModels.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a> 
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/MNIST_Data" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
+
 
   </div>
   </section>
