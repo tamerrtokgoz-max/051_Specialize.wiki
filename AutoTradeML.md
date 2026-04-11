@@ -29,3 +29,5 @@ Feature Extraction: Turning raw OHLC (Open, High, Low, Close) data into actionab
 Automated Strategy: Reducing emotional bias in trading by relying on mathematical models.
 Backtesting Visualization: Plotting signals over historical data to verify the model's accuracy.
 This project serves as a robust framework for anyone looking to bridge the gap between Quantitative Finance and Data Science.
+
+<img width="1275" height="605" alt="image" src="https://github.com/user-attachments/assets/9521b3cc-4e07-4621-acd5-cc1222d542c3" />
