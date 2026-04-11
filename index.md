@@ -81,4 +81,22 @@
             <div class="card project-card">
                 <div class="card-body">
                     <h5 class="card-title"><i class="fa-solid fa-layer-group me-2"></i>Multi-Model Comparison</h5>
-                    <p class="
+                    <p class="card-text text-secondary">Emlak fiyat tahmini için XGBoost, SVR ve AdaBoost gibi modellerin performans analizi.</p>
+                    <div class="mb-3">
+                        <span class="badge badge-tech">XGBoost</span>
+                        <span class="badge badge-tech">Regression</span>
+                    </div>
+                    <a href="#" class="btn btn-sm btn-info text-dark fw-bold">Repo'ya Git</a>
+                </div>
+            </div>
+        </div>
+
+        </div>
+</div>
+
+<footer class="py-4 text-center border-top border-secondary">
+    <p class="text-secondary">&copy; 2026 Tamer - GitHub Pages</p>
+</footer>
+
+</body>
+</html>
