@@ -96,6 +96,30 @@
 
 </div>
 
+      <h3>MNIST Hand Writing</h3>
+      <p>MNIST Handwritten Digit Classification
+This project implements a Deep Learning model to recognize and classify handwritten digits (0-9) using the classic MNIST dataset. It demonstrates the fundamental principles of Computer Vision and neural network architecture using the Keras/TensorFlow framework.</p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/MNIST_Data.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a> 
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/MNIST_Data" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/MNIST_Data" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
+
+
   </div>
   </section>
 </body>
