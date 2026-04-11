@@ -1,86 +1,41 @@
 <!DOCTYPE html>
 <html lang="tr">
 
-<header>
-  <img src="https://copilot.microsoft.com/th/id/BCO.592ba5e0-f294-4dca-bb19-e1ce1531d6e0.png" 
-       alt="GitHub Projelerim Banner" 
-       style="width:100%; max-height:300px; object-fit:cover;">
-  <h1>GitHub Projelerim</h1>
-  <p>Kodlarımı keşfetmek için aşağıdaki projelere göz at!</p>
-</header>
-
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projelerim</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f4f4f4;
-      margin: 0;
-      padding: 0;
-    }
-    header {
-      background: #24292e;
-      color: white;
-      text-align: center;
-      padding: 2rem;
-    }
-    .projects {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin: 2rem;
-    }
-    .card {
-      background: white;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-      margin: 1rem;
-      padding: 1.5rem;
-      width: 300px;
-      text-align: center;
-    }
-    .card h3 {
-      margin-top: 0;
-    }
-    .card a {
-      display: inline-block;
-      margin-top: 1rem;
-      text-decoration: none;
-      color: #0366d6;
-      font-weight: bold;
-    }
-    .card a:hover {
-      text-decoration: underline;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>GitHub Projelerim</h1>
-    <p>Kodlarımı keşfetmek için aşağıdaki projelere göz at!</p>
-  </header>
 
   <section class="projects">
     <div class="card">
-      <h3>Proje 1</h3>
-      <p>Kısa açıklama: Web uygulaması örneği.</p>
-      <a href="https://github.com/kullanici/proje1" target="_blank">GitHub'da Gör</a>
+
+      <h3>Algoritmic Trade With ML</h3>
+      <p>Time Series Analysis: Analyzing data points collected over time. Feature Extraction: Turning raw OHLC (Open, High, Low, Close) data into actionable indicators. Automated Strategy: Reducing emotional bias in trading by relying on mathematical models. Backtesting Visualization: Plotting signals over historical data to verify the model's accuracy. </p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/AlgoritmicTrade_ML.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a>
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/AlgoritmicTrade" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/AutoTradeML" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
     </div>
 
-    <div class="card">
-      <h3>Proje 2</h3>
-      <p>Kısa açıklama: Python veri analizi aracı.</p>
-      <a href="https://github.com/kullanici/proje2" target="_blank">GitHub'da Gör</a>
-    </div>
 
-    <div class="card">
-      <h3>Proje 3</h3>
-      <p>Kısa açıklama: Mobil uygulama denemesi.</p>
-      <a href="https://github.com/kullanici/proje3" target="_blank">GitHub'da Gör</a>
-    </div>
+<img width="1362" height="788" alt="image" src="https://github.com/user-attachments/assets/fa4467ac-f155-4ce2-8042-c75c558bbf3e" />
+
+
+
   </section>
 </body>
 </html>
