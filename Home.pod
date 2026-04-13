@@ -8,6 +8,31 @@
   <section class="projects">
     <div class="card">
 
+      <h3>Ted Ideas (NLP)</h3>
+      <p>This project focuses on extracting and analyzing intellectual content from the TED Ideas platform. By leveraging web scraping techniques and Natural Language Processing (NLP), the project aims to identify key themes, categorize discussions, and visualize the most influential concepts across various domains such as Technology, Business, Science, and Arts. </p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/TedIdeas(NLP).ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a>
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/TedTalks" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/TedIdeas" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
+
       <h3>Algoritmic Trade With ML</h3>
       <p>Time Series Analysis: Analyzing data points collected over time. Feature Extraction: Turning raw OHLC (Open, High, Low, Close) data into actionable indicators. Automated Strategy: Reducing emotional bias in trading by relying on mathematical models. Backtesting Visualization: Plotting signals over historical data to verify the model's accuracy. </p>
 
