@@ -18,7 +18,7 @@ This project aims to predict annual medical insurance costs using the LightGBM R
     <b>JPYNP Codes</b>
   </a>
 
-  <a href="https://huggingface.co/spaces/TamerTokgoz/Healt_Insurance" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+  <a href="https://huggingface.co/spaces/TamerTokgoz/Health_Insurance" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
     <span style="font-size: 20px; margin-right: 8px;">🤗</span>
     <b>Hugging Face App</b>
   </a>
