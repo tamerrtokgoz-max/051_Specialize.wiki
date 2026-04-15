@@ -7,6 +7,32 @@
 
   <section class="projects">
     <div class="card">
+
+      <h3>Food Delivery Time</h3>
+      <p>Description: >This project is an end-to-end machine learning application designed to predict food delivery times based on real-world operational factors such as traffic, weather conditions, courier characteristics, and preparation time. The system combines feature engineering, model training, and an interactive user interface deployed via Hugging Face Spaces.</p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/DeliveryTime.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a>
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/FoodDeliveryTime" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/Food_Delivery" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
+
       <h3>Healt Insurance</h3>
       <p>Description: >Advanced Machine Learning Approach with Feature Engineering
 This project aims to predict annual medical insurance costs using the LightGBM Regressor. The study focuses on how demographic factors and lifestyle choices impact healthcare expenses.</p>
