@@ -65,3 +65,4 @@ The project includes:
 > raw timestamps are less useful than engineered time difference
 
 <img width="920" height="679" alt="image" src="https://github.com/user-attachments/assets/f8446826-8d02-483a-8bb7-58ced3a06064" />
+<img width="1653" height="825" alt="image" src="https://github.com/user-attachments/assets/26b05cfc-5c94-494a-a340-c1433c49ffeb" />
