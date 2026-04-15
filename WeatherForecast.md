@@ -21,5 +21,6 @@ Now let’s move to the task of weather forecasting. I will be using the Faceboo
 
 <img width="698" height="234" alt="image" src="https://github.com/user-attachments/assets/d334c6e8-a35d-4040-a3b9-33ffe65cedca" />
 
+<img width="1830" height="754" alt="image" src="https://github.com/user-attachments/assets/9f222cc7-2d10-4f8b-b61e-113d5b847602" />
 
 
