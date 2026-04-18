@@ -7,6 +7,30 @@
 
   <section class="projects">
     <div class="card">
+      <h3>Earthquake Forecast</h3>
+      <p>Description: >Earthquake Prediction and Risk Analysis System project aims to analyze earthquake data using machine learning techniques and generate predictive insights based on historical seismic activity.Real-time data collection from the USGS API</p>
+
+<div style="display: flex; gap: 15px; flex-wrap: wrap; align-items: center; font-family: sans-serif;">
+  
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/blob/main/EQ.ipynb" target="_blank" style="text-decoration: none; color: white; background: #24292e; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>JPYNP Codes</b>
+  </a>
+
+  <a href="https://huggingface.co/spaces/TamerTokgoz/EQForecast" target="_blank" style="text-decoration: none; color: black; background: #FFD21E; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <span style="font-size: 20px; margin-right: 8px;">🤗</span>
+    <b>Hugging Face App</b>
+  </a>
+
+  <a href="https://github.com/tamerrtokgoz-max/051_Specialize/wiki/EQ_Forecast" target="_blank" style="text-decoration: none; color: white; background: #0366d6; padding: 10px 18px; border-radius: 8px; display: flex; align-items: center; transition: 0.3s;">
+    <img src="https://cdn-icons-png.flaticon.com/512/1156/1156644.png" width="20" style="filter: invert(1); margin-right: 8px;">
+    <b>Details & Wiki</b>
+  </a>
+
+</div>
+
+<hr style="height:5px; border:none; color:#333; background-color:#333; background-image:linear-gradient(to right, #ccc, #333, #ccc);">
+
 
       <h3>Weather Forecast</h3>
       <p>Description: >Weather forecasting is the task of forecasting weather conditions for a given location and time. With the use of weather data and algorithms, it is possible to predict weather conditions for the next 365 days. The system delivers online data.</p>
