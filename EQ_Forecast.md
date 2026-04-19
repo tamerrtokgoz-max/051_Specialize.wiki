@@ -98,3 +98,10 @@ Deep learning models (LSTM) for time-series prediction
 Integration with early warning systems
 Real-time risk scoring dashboards
 "Developed an end-to-end earthquake prediction system using real-time USGS data, incorporating clustering, feature engineering, and Random Forest regression, achieving strong predictive performance (R² > 0.8)."
+
+<img width="1190" height="626" alt="image" src="https://github.com/user-attachments/assets/d2f177aa-ad4c-4599-bfe5-11aebfeffd7f" />
+
+<img width="1044" height="510" alt="image" src="https://github.com/user-attachments/assets/92823a9b-76a2-4917-ada3-32b396295c55" />
+
+<img width="1648" height="810" alt="image" src="https://github.com/user-attachments/assets/5d1234b0-0b55-4ef4-81f1-7f5caf171c6c" />
+
